@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "606804661073",
+    "project_id": "move-machine-ffbe1",
+    "storage_bucket": "move-machine-ffbe1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606804661073:android:20f2f22c7aae17ae41f970",
+        "android_client_info": {
+          "package_name": "com.example.move_machine"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBY8Tehian-rtmqjZGgueBtZS67Fg000jA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
